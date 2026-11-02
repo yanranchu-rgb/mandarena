@@ -30,6 +30,11 @@ Speech recognition works best in **Google Chrome** with a microphone.
 - **Custom vocabulary** — paste any word list; the board auto-sizes (3×3 to 10×10).
 - **Better single-syllable recognition** — interim results plus toneless-pinyin
   matching, so homophones (是/事, 四/寺 …) count and short words don't need dragging.
+- **Pronunciation Pitfalls** (`/pitfalls`) — flashcard drills for pinyin that
+  doesn't sound how it looks. First set: **u vs ü** (real "oo" after
+  b p m f d t n l g k h zh ch sh r; ü after j q x y; nü/lü keep the dots).
+  Flip, shuffle, and hear each example word via the browser's Chinese voice.
+  Decks live in `static/pitfalls.js`; add a set by pushing onto `SETS`.
 
 ## Run locally
 ```bash

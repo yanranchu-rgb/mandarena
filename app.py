@@ -200,6 +200,14 @@ def online():
     return render_template("online.html")
 
 
+@app.route("/pitfalls")
+def pitfalls():
+    # Pronunciation Pitfalls: flashcard drills for pinyin spellings that hide
+    # more than one sound (e.g. "u" after j/q/x is really ü). Static page;
+    # the decks live in static/pitfalls.js.
+    return render_template("pitfalls.html")
+
+
 @app.route("/get_words")
 def get_words():
     # Used by the local game: 100 unique random words.
