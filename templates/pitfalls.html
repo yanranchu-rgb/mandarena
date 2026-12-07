@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Mandarena — Pronunciation Pitfalls</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}" />
+  <link rel="icon" type="image/x-icon" href="{{ url_for('static', filename='favicon.ico') }}">
+</head>
+
+<body>
+  <header class="top-header">
+    <h1 class="title"><a href="{{ url_for('index') }}" class="title-link">Mandarena</a> <span class="mode-badge">PITFALLS</span></h1>
+  </header>
+
+  <main class="pit-wrap">
+    <p class="menu-tagline">One letter, two sounds. Read the pinyin, say it out loud, then flip to check.</p>
+
+    <!-- Pitfall picker -->
+    <nav class="pit-tabs" id="pitTabs" aria-label="Pitfall sets"></nav>
+
+    <!-- Rule card for the current set -->
+    <section class="pit-rule" id="pitRule"></section>
+
+    <!-- Progress + group chip -->
+    <div class="pit-bar">
+      <span class="pit-count" id="pitCount"></span>
+      <span class="pit-chip" id="pitChip"></span>
+    </div>
+
+    <!-- Flip card -->
+    <div class="pit-stage">
+      <button class="pit-card" id="pitCard" aria-label="Flashcard, tap to flip">
+        <div class="pit-face pit-front">
+          <span class="pit-prompt">SAY IT</span>
+          <span class="pit-pinyin" id="pitPinyin"></span>
+          <span class="pit-prompt dim">tap to check</span>
+        </div>
+        <div class="pit-face pit-back">
+          <span class="pit-say" id="pitSay"></span>
+          <span class="pit-example" id="pitExample"></span>
+          <span class="pit-hint" id="pitHint"></span>
+          <span class="pit-teacher" id="pitTeacher"></span>
+        </div>
+      </button>
+    </div>
+
+    <div class="buttons pit-nav">
+      <button class="pix-btn small" id="pitPrev">‹ PREV</button>
+      <button class="pix-btn small speak" id="pitFlip">FLIP</button>
+      <button class="pix-btn small" id="pitHear" title="Hear the example word">🔊 HEAR</button>
+      <button class="pix-btn small" id="pitNext">NEXT ›</button>
+    </div>
+    <div class="buttons pit-nav">
+      <button class="pix-btn tiny" id="pitShuffle">🎲 SHUFFLE</button>
+      <button class="pix-btn tiny" id="pitOrder">IN ORDER</button>
+    </div>
+
+    <p class="menu-note">Space = flip · ← → = move · S = shuffle · H = hear. Audio uses your browser's Chinese voice (Chrome/Safari).</p>
+  </main>
+
+  <script src="{{ url_for('static', filename='pitfalls.js') }}"></script>
+</body>
+</html>
